@@ -123,14 +123,16 @@ Welcome to my GitHub profile! I am **Yassine Louati**, a future Data Science and
 ---
 
 ## 📜 Certifications
-* 🏆 **SQL™ — Oracle Database SQL Certified Associate**
-* 🏆 **PCAP™ — Certified Associate Python Programmer**
-* 🏆 **PSM I — Professional Scrum Master I**
-* 🏆 **Agile Project Management — HP LIFE**
-* 🏆 **Introduction to Prompt Engineering with GitHub Copilot**
-* 🏆 **Artificial Intelligence for Business**
-* 🏆 **Gemini for Google Workspace**
-* 🏆 **Online Freelancing Strategies and AI**
+- 🏆 **PSM-AI Essentials — Professional Scrum Master™ AI Essentials (Scrum.org)**
+- 🏆 **PSM II™ — Professional Scrum Master™ II (Scrum.org)**
+- 🏆 **PSM I™ — Professional Scrum Master™ I (Scrum.org)**
+- 🏆 **Oracle Database SQL Certified Associate (1Z0-071)**
+- 🏆 **PCAP™ — Certified Associate in Python Programming**
+- 🏆 **Agile Project Management — HP LIFE**
+- 🏆 **Introduction to Prompt Engineering with GitHub Copilot**
+- 🏆 **Artificial Intelligence for Business**
+- 🏆 **Gemini for Google Workspace**
+- 🏆 **Online Freelancing Strategies and AI**
 
 ---
 
