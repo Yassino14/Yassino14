@@ -1,24 +1,20 @@
-<!-- Cinematic Title Sequence Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0908,50:1F190A,100:0A0908&height=170&section=header&text=YASSINE%20LOUATI&fontSize=54&fontColor=E5C158&fontAlignY=48&desc=G%20I%20T%20H%20U%20B%20%20P%20I%20C%20T%20U%20R%20E%20S%20%20P%20R%20E%20S%20E%20N%20T%20S&descAlignY=20&descSize=13&animation=fadeIn" width="100%" alt="Yassine Louati Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0908,50:D4AF37,100:0A0908&height=180&section=header&text=YASSINE%20LOUATI&fontSize=52&fontColor=F5E6A8&fontAlignY=38&desc=DATA%20SCIENCE%20%26%20AI%20ENGINEER&descAlignY=60&descSize=16&animation=twinkling" width="100%" alt="Yassine Louati" />
 
-  <!-- Optional: Keep your custom banner below or remove this line if you prefer the pure gold title -->
   <img src="visite.png" alt="Banner Image" width="100%" />
   <br><br>
 
-  <!-- Animated Golden Subtitle -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=600&size=22&duration=3000&pause=1000&color=E5C158&center=true&vCenter=true&width=800&lines=FUTURE+DATA+SCIENCE+%26+AI+ENGINEER;TURNING+DATA+INTO+ACTIONABLE+INSIGHTS;BUILDING+INTELLIGENT+SYSTEMS+%26+EXPERIENCES" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=700&size=24&duration=2800&pause=900&color=E5C158&center=true&vCenter=true&width=850&lines=WELCOME+TO+MY+GITHUB+UNIVERSE;DATA+SCIENCE+%26+AI+ENGINEER;FULL+STACK+DEVELOPER;TURNING+DATA+INTO+ACTIONABLE+INSIGHTS" alt="Typing SVG" />
   <br>
 
-  <!-- Golden Visitor Counter -->
-  <img src="https://komarev.com/ghpvc/?username=Yassino14&label=AUDIENCE%20VIEWS&color=D4AF37&style=for-the-badge" alt="Visitor Counter" />
+  <img src="https://komarev.com/ghpvc/?username=Yassino14&label=PROFILE%20VIEWS&color=D4AF37&style=for-the-badge" alt="Visitor Counter" />
 </div>
 
 <br>
 
----
-
-### ✦ `T H E   L E A D`
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=600&size=18&duration=3500&pause=1500&color=D4AF37&center=true&vCenter=true&width=500&lines=%E2%9C%A6+A+B+O+U+T+++M+E+%E2%9C%A6" alt="About Me" />
+</div>
 
 > *"Turning raw data into intelligent, actionable stories — one model at a time."*
 
@@ -46,26 +42,22 @@ Welcome to my GitHub profile. I am **Yassine Louati**, a future **Data Science &
 
 <br>
 
----
-
-### ✦ `B E H I N D   T H E   S C E N E S`
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0908,50:D4AF37,100:0A0908&height=3" width="100%" />
 
 <div align="center">
-  <!-- Overall GitHub Stats (Obsidian & Gold) -->
-  <img src="https://github-readme-stats.vercel.app/api?username=Yassino14&show_icons=true&hide_border=false&border_color=3A2E14&bg_color=0D0C0A&title_color=E5C158&text_color=D4CFC7&icon_color=D4AF37&count_private=true&include_all_commits=true" height="195px" alt="GitHub Stats" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=600&size=18&duration=3500&pause=1500&color=D4AF37&center=true&vCenter=true&width=500&lines=%E2%9C%A6+G+I+T+H+U+B+++A+N+A+L+Y+T+I+C+S+%E2%9C%A6" alt="GitHub Analytics" />
+</div>
 
-  <!-- GitHub Streak Stats (Obsidian & Gold) -->
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Yassino14&show_icons=true&hide_border=false&border_color=3A2E14&bg_color=0D0C0A&title_color=E5C158&text_color=D4CFC7&icon_color=D4AF37&count_private=true&include_all_commits=true" height="195px" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com/?user=Yassino14&hide_border=false&border=3A2E14&background=0D0C0A&ring=D4AF37&fire=F3D57C&currStreakNum=F5F0E6&sideNums=F5F0E6&currStreakLabel=E5C158&sideLabels=A89F91&dates=8C7335" height="195px" alt="GitHub Streak" />
   <br><br>
-
-  <!-- Activity Graph (Obsidian & Gold) -->
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yassino14&bg_color=0D0C0A&color=E5C158&line=D4AF37&point=F5F0E6&area=true&area_color=D4AF37&hide_border=false" width="100%" alt="Activity Graph" />
 </div>
 
 <br>
 
 <div align="center">
-  <!-- Snake Animation -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yassino14/Yassino14/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yassino14/Yassino14/output/github-contribution-grid-snake.svg">
@@ -73,9 +65,11 @@ Welcome to my GitHub profile. I am **Yassine Louati**, a future **Data Science &
   </picture>
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0908,50:D4AF37,100:0A0908&height=3" width="100%" />
 
-### ✦ `T H E   C A S T` &nbsp; *(Tech Stack)*
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=600&size=18&duration=3500&pause=1500&color=D4AF37&center=true&vCenter=true&width=500&lines=%E2%9C%A6+T+E+C+H+++S+T+A+C+K+%E2%9C%A6" alt="Tech Stack" />
+</div>
 
 <div align="center">
 
@@ -112,7 +106,6 @@ Welcome to my GitHub profile. I am **Yassine Louati**, a future **Data Science &
   <img src="https://img.shields.io/badge/Next.js-0D0C0A?style=for-the-badge&logo=next.js&logoColor=D4AF37" alt="Next.js"/>
   <img src="https://img.shields.io/badge/React-0D0C0A?style=for-the-badge&logo=react&logoColor=D4AF37" alt="React"/>
   <img src="https://img.shields.io/badge/Node.js-0D0C0A?style=for-the-badge&logo=node.js&logoColor=D4AF37" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/FastAPI-0D0C0A?style=for-the-badge&logo=fastapi&logoColor=D4AF37" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/Django-0D0C0A?style=for-the-badge&logo=django&logoColor=D4AF37" alt="Django"/>
   <img src="https://img.shields.io/badge/.NET-0D0C0A?style=for-the-badge&logo=.net&logoColor=D4AF37" alt=".NET"/>
   <img src="https://img.shields.io/badge/HTML5-0D0C0A?style=for-the-badge&logo=html5&logoColor=D4AF37" alt="HTML5"/>
@@ -149,9 +142,11 @@ Welcome to my GitHub profile. I am **Yassine Louati**, a future **Data Science &
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0908,50:D4AF37,100:0A0908&height=3" width="100%" />
 
-### ✦ `A C C O L A D E S   &   C E R T I F I C A T I O N S`
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=600&size=18&duration=3500&pause=1500&color=D4AF37&center=true&vCenter=true&width=500&lines=%E2%9C%A6+C+E+R+T+I+F+I+C+A+T+I+O+N+S+%E2%9C%A6" alt="Certifications" />
+</div>
 
 | # | Credential | Issuing Organization |
 | :-: | :--- | :--- |
@@ -166,9 +161,13 @@ Welcome to my GitHub profile. I am **Yassine Louati**, a future **Data Science &
 | `09` | **Gemini for Google Workspace** | Google |
 | `10` | **Online Freelancing Strategies and AI** | — |
 
----
+<br>
 
-### ✦ `S T A R R I N G` &nbsp; *(Featured Projects)*
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0908,50:D4AF37,100:0A0908&height=3" width="100%" />
+
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=600&size=18&duration=3500&pause=1500&color=D4AF37&center=true&vCenter=true&width=500&lines=%E2%9C%A6+F+E+A+T+U+R+E+D+++P+R+O+J+E+C+T+S+%E2%9C%A6" alt="Featured Projects" />
+</div>
 
 <table>
   <tr>
@@ -216,3 +215,57 @@ Welcome to my GitHub profile. I am **Yassine Louati**, a future **Data Science &
         <img src="photool.png" width="100%" alt="Photool" />
         <br>
         <sub><code>06</code></sub> &nbsp; <strong>Photool</strong>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Yassino14/zaytoun">
+        <img src="zaytoun.png" width="100%" alt="Zaytoun" />
+        <br>
+        <sub><code>07</code></sub> &nbsp; <strong>Zaytoun</strong>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Yassino14/zooland">
+        <img src="zooland.png" width="100%" alt="Zooland" />
+        <br>
+        <sub><code>08</code></sub> &nbsp; <strong>Zooland</strong>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Yassino14/VisionDB">
+        <img src="visiondB.png" width="100%" alt="VisionDB" />
+        <br>
+        <sub><code>09</code></sub> &nbsp; <strong>VisionDB</strong>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Yassino14/VisionFront">
+        <img src="visionfront.png" width="100%" alt="VisionFront" />
+        <br>
+        <sub><code>10</code></sub> &nbsp; <strong>VisionFront</strong>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0908,50:D4AF37,100:0A0908&height=3" width="100%" />
+
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=600&size=18&duration=3000&pause=1200&color=E5C158&center=true&vCenter=true&width=600&lines=LET'S+BUILD+SOMETHING+EXTRAORDINARY;OPEN+FOR+COLLABORATIONS+%26+OPPORTUNITIES" alt="Let's Connect" />
+  <br>
+  <a href="mailto:louati.yessine1@gmail.com">
+    <img src="https://img.shields.io/badge/DIRECT%20INQUIRIES-louati.yessine1%40gmail.com-D4AF37?style=for-the-badge&labelColor=0D0C0A" alt="Email" />
+  </a>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0908,50:D4AF37,100:0A0908&height=110&section=footer&animation=twinkling" width="100%" alt="Footer Wave" />
+</div>
