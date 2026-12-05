@@ -1,48 +1,68 @@
-<!-- Banner Section -->
+<!-- Cinematic Title Sequence Header -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0908,50:1F190A,100:0A0908&height=170&section=header&text=YASSINE%20LOUATI&fontSize=54&fontColor=E5C158&fontAlignY=48&desc=G%20I%20T%20H%20U%20B%20%20P%20I%20C%20T%20U%20R%20E%20S%20%20P%20R%20E%20S%20E%20N%20T%20S&descAlignY=20&descSize=13&animation=fadeIn" width="100%" alt="Yassine Louati Header" />
+
+  <!-- Optional: Keep your custom banner below or remove this line if you prefer the pure gold title -->
   <img src="visite.png" alt="Banner Image" width="100%" />
   <br><br>
 
-  <!-- Animated Typing Header -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=600&size=30&pause=1000&color=00F0FF&center=true&vCenter=true&width=800&lines=Welcome+to+my+GitHub+Universe;I'm+Yassine+Louati;Future+Data+Science+%26+AI+Engineer;Turning+Data+into+Actionable+Insights" alt="Typing SVG" />
+  <!-- Animated Golden Subtitle -->
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=600&size=22&duration=3000&pause=1000&color=E5C158&center=true&vCenter=true&width=800&lines=FUTURE+DATA+SCIENCE+%26+AI+ENGINEER;TURNING+DATA+INTO+ACTIONABLE+INSIGHTS;BUILDING+INTELLIGENT+SYSTEMS+%26+EXPERIENCES" alt="Typing SVG" />
   <br>
 
-  <!-- Visitor Counter -->
-  <img src="https://komarev.com/ghpvc/?username=Yassino14&label=PROFILE%20VIEWS&color=00B4D8&style=for-the-badge" alt="Visitor Counter" />
+  <!-- Golden Visitor Counter -->
+  <img src="https://komarev.com/ghpvc/?username=Yassino14&label=AUDIENCE%20VIEWS&color=D4AF37&style=for-the-badge" alt="Visitor Counter" />
 </div>
 
 <br>
 
-## 🌌 About Me
-Welcome to my GitHub profile! I am **Yassine Louati**, a future Data Science and AI Engineer. I love creating innovative projects and sharing my work with the world. Feel free to explore my repositories and connect with me through my socials below.
+---
+
+### ✦ `T H E   L E A D`
+
+> *"Turning raw data into intelligent, actionable stories — one model at a time."*
+
+Welcome to my GitHub profile. I am **Yassine Louati**, a future **Data Science & AI Engineer** passionate about crafting innovative, high-impact projects at the intersection of machine learning, software engineering, and design. Explore my repositories below or connect with me directly.
+
+<br>
 
 <div align="center">
-
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/YassinoLouati)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/king_yassino)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yassine-louati-9629a219a/)
-[![Website](https://img.shields.io/badge/Website-000000.svg?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.foryassinozone.tech)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:louati.yessine1@gmail.com)
-
+  <a href="https://www.foryassinozone.tech">
+    <img src="https://img.shields.io/badge/PORTFOLIO-0D0C0A?style=for-the-badge&logo=google-chrome&logoColor=D4AF37" alt="Website" />
+  </a>
+  <a href="https://www.linkedin.com/in/yassine-louati-9629a219a/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0D0C0A?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" />
+  </a>
+  <a href="mailto:louati.yessine1@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-0D0C0A?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email" />
+  </a>
+  <a href="https://instagram.com/king_yassino">
+    <img src="https://img.shields.io/badge/INSTAGRAM-0D0C0A?style=for-the-badge&logo=instagram&logoColor=D4AF37" alt="Instagram" />
+  </a>
+  <a href="https://facebook.com/YassinoLouati">
+    <img src="https://img.shields.io/badge/FACEBOOK-0D0C0A?style=for-the-badge&logo=facebook&logoColor=D4AF37" alt="Facebook" />
+  </a>
 </div>
+
+<br>
 
 ---
 
-## 📊 GitHub Analytics
+### ✦ `B E H I N D   T H E   S C E N E S`
 
 <div align="center">
-  <!-- Overall GitHub Stats -->
-  <img src="https://github-readme-stats.vercel.app/api?username=Yassino14&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=8B949E&icon_color=00B4D8&count_private=true&include_all_commits=true" height="195px" alt="GitHub Stats" />
+  <!-- Overall GitHub Stats (Obsidian & Gold) -->
+  <img src="https://github-readme-stats.vercel.app/api?username=Yassino14&show_icons=true&hide_border=false&border_color=3A2E14&bg_color=0D0C0A&title_color=E5C158&text_color=D4CFC7&icon_color=D4AF37&count_private=true&include_all_commits=true" height="195px" alt="GitHub Stats" />
 
-  <!-- GitHub Streak Stats -->
-  <img src="https://streak-stats.demolab.com/?user=Yassino14&theme=tokyonight&hide_border=true&background=0D1117&ring=00B4D8&fire=00F0FF&currStreakNum=00F0FF&sideNums=8B949E&sideLabels=8B949E&dates=8B949E" height="195px" alt="GitHub Streak" />
+  <!-- GitHub Streak Stats (Obsidian & Gold) -->
+  <img src="https://streak-stats.demolab.com/?user=Yassino14&hide_border=false&border=3A2E14&background=0D0C0A&ring=D4AF37&fire=F3D57C&currStreakNum=F5F0E6&sideNums=F5F0E6&currStreakLabel=E5C158&sideLabels=A89F91&dates=8C7335" height="195px" alt="GitHub Streak" />
   <br><br>
 
-  <!-- Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yassino14&bg_color=0D1117&color=00F0FF&line=00B4D8&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+  <!-- Activity Graph (Obsidian & Gold) -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yassino14&bg_color=0D0C0A&color=E5C158&line=D4AF37&point=F5F0E6&area=true&area_color=D4AF37&hide_border=false" width="100%" alt="Activity Graph" />
 </div>
 
----
+<br>
 
 <div align="center">
   <!-- Snake Animation -->
@@ -55,88 +75,100 @@ Welcome to my GitHub profile! I am **Yassine Louati**, a future Data Science and
 
 ---
 
-## 💻 Tech Stack
+### ✦ `T H E   C A S T` &nbsp; *(Tech Stack)*
 
 <div align="center">
-  <p>
-    <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-    <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
-    <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-    <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript"/>
-    <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-    <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"/>
-    <img src="https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
-    <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-    <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-    <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React"/>
-    <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next JS"/>
-    <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="NodeJS"/>
-    <img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
-    <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" alt="FastAPI"/>
-    <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" alt=".NET"/>
-    <img src="https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/Oracle%20SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle SQL"/>
-    <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" alt="SQL Server"/>
-    <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-    <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="Postgres"/>
-    <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-    <img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-    <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB"/>
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white" alt="TensorFlow"/>
-    <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" alt="PyTorch"/>
-    <img src="https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white" alt="Keras"/>
-    <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn"/>
-    <img src="https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white" alt="Scipy"/>
-    <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-    <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-    <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black" alt="Matplotlib"/>
-    <img src="https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
-    <img src="https://img.shields.io/badge/mlflow-%230194E2.svg?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>
-    <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white" alt="Streamlit"/>
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-    <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-    <img src="https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge&logo=scrumalliance&logoColor=white" alt="Scrum"/>
-    <img src="https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
-    <img src="https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX"/>
-    <img src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-    <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-    <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white" alt="Adobe After Effects"/>
-    <img src="https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white" alt="Adobe Photoshop"/>
-    <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white" alt="Adobe Premiere Pro"/>
-    <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" alt="Canva"/>
-    <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-  </p>
+
+**`L A N G U A G E S`**
+<p>
+  <img src="https://img.shields.io/badge/Python-0D0C0A?style=for-the-badge&logo=python&logoColor=D4AF37" alt="Python"/>
+  <img src="https://img.shields.io/badge/TypeScript-0D0C0A?style=for-the-badge&logo=typescript&logoColor=D4AF37" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/JavaScript-0D0C0A?style=for-the-badge&logo=javascript&logoColor=D4AF37" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Java-0D0C0A?style=for-the-badge&logo=openjdk&logoColor=D4AF37" alt="Java"/>
+  <img src="https://img.shields.io/badge/C%23-0D0C0A?style=for-the-badge&logo=csharp&logoColor=D4AF37" alt="C#"/>
+  <img src="https://img.shields.io/badge/C-0D0C0A?style=for-the-badge&logo=c&logoColor=D4AF37" alt="C"/>
+  <img src="https://img.shields.io/badge/R-0D0C0A?style=for-the-badge&logo=r&logoColor=D4AF37" alt="R"/>
+  <img src="https://img.shields.io/badge/PHP-0D0C0A?style=for-the-badge&logo=php&logoColor=D4AF37" alt="PHP"/>
+</p>
+
+**`A I  &  D A T A   S C I E N C E`**
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-0D0C0A?style=for-the-badge&logo=pytorch&logoColor=D4AF37" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/TensorFlow-0D0C0A?style=for-the-badge&logo=tensorflow&logoColor=D4AF37" alt="TensorFlow"/>
+  <img src="https://img.shields.io/badge/Keras-0D0C0A?style=for-the-badge&logo=keras&logoColor=D4AF37" alt="Keras"/>
+  <img src="https://img.shields.io/badge/scikit--learn-0D0C0A?style=for-the-badge&logo=scikit-learn&logoColor=D4AF37" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/SciPy-0D0C0A?style=for-the-badge&logo=scipy&logoColor=D4AF37" alt="SciPy"/>
+  <img src="https://img.shields.io/badge/Pandas-0D0C0A?style=for-the-badge&logo=pandas&logoColor=D4AF37" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-0D0C0A?style=for-the-badge&logo=numpy&logoColor=D4AF37" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/MLflow-0D0C0A?style=for-the-badge&logo=mlflow&logoColor=D4AF37" alt="MLflow"/>
+  <img src="https://img.shields.io/badge/Streamlit-0D0C0A?style=for-the-badge&logo=streamlit&logoColor=D4AF37" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/Plotly-0D0C0A?style=for-the-badge&logo=plotly&logoColor=D4AF37" alt="Plotly"/>
+  <img src="https://img.shields.io/badge/Matplotlib-0D0C0A?style=for-the-badge&logo=python&logoColor=D4AF37" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Power%20BI-0D0C0A?style=for-the-badge&logo=powerbi&logoColor=D4AF37" alt="Power BI"/>
+</p>
+
+**`W E B  &  F R A M E W O R K S`**
+<p>
+  <img src="https://img.shields.io/badge/Next.js-0D0C0A?style=for-the-badge&logo=next.js&logoColor=D4AF37" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/React-0D0C0A?style=for-the-badge&logo=react&logoColor=D4AF37" alt="React"/>
+  <img src="https://img.shields.io/badge/Node.js-0D0C0A?style=for-the-badge&logo=node.js&logoColor=D4AF37" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/FastAPI-0D0C0A?style=for-the-badge&logo=fastapi&logoColor=D4AF37" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Django-0D0C0A?style=for-the-badge&logo=django&logoColor=D4AF37" alt="Django"/>
+  <img src="https://img.shields.io/badge/.NET-0D0C0A?style=for-the-badge&logo=.net&logoColor=D4AF37" alt=".NET"/>
+  <img src="https://img.shields.io/badge/HTML5-0D0C0A?style=for-the-badge&logo=html5&logoColor=D4AF37" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-0D0C0A?style=for-the-badge&logo=css3&logoColor=D4AF37" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Bootstrap-0D0C0A?style=for-the-badge&logo=bootstrap&logoColor=D4AF37" alt="Bootstrap"/>
+</p>
+
+**`D A T A B A S E S`**
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-0D0C0A?style=for-the-badge&logo=postgresql&logoColor=D4AF37" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Oracle%20SQL-0D0C0A?style=for-the-badge&logo=oracle&logoColor=D4AF37" alt="Oracle SQL"/>
+  <img src="https://img.shields.io/badge/SQL%20Server-0D0C0A?style=for-the-badge&logo=microsoftsqlserver&logoColor=D4AF37" alt="SQL Server"/>
+  <img src="https://img.shields.io/badge/MySQL-0D0C0A?style=for-the-badge&logo=mysql&logoColor=D4AF37" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/MongoDB-0D0C0A?style=for-the-badge&logo=mongodb&logoColor=D4AF37" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/SQLite-0D0C0A?style=for-the-badge&logo=sqlite&logoColor=D4AF37" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/MariaDB-0D0C0A?style=for-the-badge&logo=mariadb&logoColor=D4AF37" alt="MariaDB"/>
+</p>
+
+**`T O O L S  &  C R E A T I V E   S U I T E`**
+<p>
+  <img src="https://img.shields.io/badge/Docker-0D0C0A?style=for-the-badge&logo=docker&logoColor=D4AF37" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Git-0D0C0A?style=for-the-badge&logo=git&logoColor=D4AF37" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-0D0C0A?style=for-the-badge&logo=github&logoColor=D4AF37" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Vercel-0D0C0A?style=for-the-badge&logo=vercel&logoColor=D4AF37" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/Jira-0D0C0A?style=for-the-badge&logo=jira&logoColor=D4AF37" alt="Jira"/>
+  <img src="https://img.shields.io/badge/Scrum-0D0C0A?style=for-the-badge&logo=scrumalliance&logoColor=D4AF37" alt="Scrum"/>
+  <img src="https://img.shields.io/badge/LaTeX-0D0C0A?style=for-the-badge&logo=latex&logoColor=D4AF37" alt="LaTeX"/>
+  <img src="https://img.shields.io/badge/Figma-0D0C0A?style=for-the-badge&logo=figma&logoColor=D4AF37" alt="Figma"/>
+  <img src="https://img.shields.io/badge/Photoshop-0D0C0A?style=for-the-badge&logo=adobephotoshop&logoColor=D4AF37" alt="Photoshop"/>
+  <img src="https://img.shields.io/badge/After%20Effects-0D0C0A?style=for-the-badge&logo=adobeaftereffects&logoColor=D4AF37" alt="After Effects"/>
+  <img src="https://img.shields.io/badge/Premiere%20Pro-0D0C0A?style=for-the-badge&logo=adobepremierepro&logoColor=D4AF37" alt="Premiere Pro"/>
+  <img src="https://img.shields.io/badge/Canva-0D0C0A?style=for-the-badge&logo=canva&logoColor=D4AF37" alt="Canva"/>
+</p>
+
 </div>
 
 ---
 
-## 📜 Certifications
-- 🏆 **PSM-AI Essentials — Professional Scrum Master™ AI Essentials (Scrum.org)**
-- 🏆 **PSM II™ — Professional Scrum Master™ II (Scrum.org)**
-- 🏆 **PSM I™ — Professional Scrum Master™ I (Scrum.org)**
-- 🏆 **Oracle Database SQL Certified Associate (1Z0-071)**
-- 🏆 **PCAP™ — Certified Associate in Python Programming**
-- 🏆 **Agile Project Management — HP LIFE**
-- 🏆 **Introduction to Prompt Engineering with GitHub Copilot**
-- 🏆 **Artificial Intelligence for Business**
-- 🏆 **Gemini for Google Workspace**
-- 🏆 **Online Freelancing Strategies and AI**
+### ✦ `A C C O L A D E S   &   C E R T I F I C A T I O N S`
+
+| # | Credential | Issuing Organization |
+| :-: | :--- | :--- |
+| `01` | **PSM-AI Essentials™** — Professional Scrum Master™ AI Essentials | Scrum.org |
+| `02` | **PSM II™** — Professional Scrum Master™ II | Scrum.org |
+| `03` | **PSM I™** — Professional Scrum Master™ I | Scrum.org |
+| `04` | **Oracle Database SQL Certified Associate** *(1Z0-071)* | Oracle |
+| `05` | **PCAP™** — Certified Associate in Python Programming | Python Institute |
+| `06` | **Agile Project Management** | HP LIFE |
+| `07` | **Introduction to Prompt Engineering with GitHub Copilot** | Microsoft / GitHub |
+| `08` | **Artificial Intelligence for Business** | — |
+| `09` | **Gemini for Google Workspace** | Google |
+| `10` | **Online Freelancing Strategies and AI** | — |
 
 ---
 
-## 🌟 Featured Projects
+### ✦ `S T A R R I N G` &nbsp; *(Featured Projects)*
 
 <table>
   <tr>
@@ -144,14 +176,14 @@ Welcome to my GitHub profile! I am **Yassine Louati**, a future Data Science and
       <a href="https://github.com/Yassino14/portfolio">
         <img src="portfolio.png" width="100%" alt="Portfolio" />
         <br>
-        <strong>Personal Portfolio</strong>
+        <sub><code>01</code></sub> &nbsp; <strong>Personal Portfolio</strong>
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Yassino14/umlbeast">
         <img src="uml.png" width="100%" alt="UMLBeast" />
         <br>
-        <strong>UMLBeast</strong>
+        <sub><code>02</code></sub> &nbsp; <strong>UMLBeast</strong>
       </a>
     </td>
   </tr>
@@ -160,14 +192,14 @@ Welcome to my GitHub profile! I am **Yassine Louati**, a future Data Science and
       <a href="https://github.com/Yassino14/nerdvana">
         <img src="nerdvana.png" width="100%" alt="Nerdvana" />
         <br>
-        <strong>Nerdvana</strong>
+        <sub><code>03</code></sub> &nbsp; <strong>Nerdvana</strong>
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Yassino14/visionbi">
         <img src="visionbi.png" width="100%" alt="VisionBI" />
         <br>
-        <strong>VisionBI</strong>
+        <sub><code>04</code></sub> &nbsp; <strong>VisionBI</strong>
       </a>
     </td>
   </tr>
@@ -176,62 +208,11 @@ Welcome to my GitHub profile! I am **Yassine Louati**, a future Data Science and
       <a href="https://github.com/Yassino14/Islamy">
         <img src="Islamy.png" width="100%" alt="Islamy" />
         <br>
-        <strong>Islamy</strong>
+        <sub><code>05</code></sub> &nbsp; <strong>Islamy</strong>
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Yassino14/photool">
         <img src="photool.png" width="100%" alt="Photool" />
         <br>
-        <strong>Photool</strong>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Yassino14/zaytoun">
-        <img src="zaytoun.png" width="100%" alt="Zaytoun" />
-        <br>
-        <strong>Zaytoun</strong>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Yassino14/zooland">
-        <img src="zooland.png" width="100%" alt="Zooland" />
-        <br>
-        <strong>Zooland</strong>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Yassino14/VisionDB">
-        <img src="visiondB.png" width="100%" alt="VisionDB" />
-        <br>
-        <strong>VisionDB</strong>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Yassino14/VisionFront">
-        <img src="visionfront.png" width="100%" alt="VisionFront" />
-        <br>
-        <strong>VisionFront</strong>
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🚀 Let's Connect
-
-<div align="center">
-  📫 <strong>How to reach me:</strong> <a href="mailto:louati.yessine1@gmail.com">louati.yessine1@gmail.com</a>
-</div>
-
-<br>
-
-<!-- Footer Wave -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00B4D8&height=100&section=footer" width="100%" alt="Footer Wave" />
-</div>
+        <sub><code>06</code></sub> &nbsp; <strong>Photool</strong>
