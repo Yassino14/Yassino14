@@ -45,14 +45,11 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0908,50:D4AF37,100:0A0908&height=3" width="100%" />
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=600&size=20&duration=3000&pause=1500&color=E5C158&center=true&vCenter=true&width=500&lines=%E2%9C%A6+G+I+T+H+U+B+++A+N+A+L+Y+T+I+C+S+%E2%9C%A6" alt="GitHub Analytics" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=600&size=20&duration=3000&pause=1500&color=E5C158&center=true&vCenter=true&width=500&lines=%E2%9C%A6+G+I+T+H+U+B+++M+E+T+R+I+C+S+%E2%9C%A6" alt="GitHub Metrics" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Yassino14&hide_border=false&border=3A2E14&background=0D0C0A&ring=D4AF37&fire=F3D57C&currStreakNum=F5F0E6&sideNums=F5F0E6&currStreakLabel=E5C158&sideLabels=A89F91&dates=8C7335" height="190px" alt="GitHub Streak" />
-  <img src="https://github-readme-stats.vercel.app/api?username=Yassino14&show_icons=true&hide_border=true&bg_color=0D0C0A&title_color=E5C158&text_color=D4CFC7&icon_color=D4AF37&count_private=true&include_all_commits=true" height="190px" alt="GitHub Stats" />
-  <br><br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yassino14&bg_color=0D0C0A&color=E5C158&line=D4AF37&point=F5F0E6&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+  <img src="https://streak-stats.demolab.com/?user=Yassino14&hide_border=false&border=3A2E14&background=0D0C0A&ring=D4AF37&fire=F3D57C&currStreakNum=F5F0E6&sideNums=F5F0E6&currStreakLabel=E5C158&sideLabels=A89F91&dates=8C7335" height="200px" alt="GitHub Streak" />
 </div>
 
 <br>
