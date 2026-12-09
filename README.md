@@ -150,13 +150,14 @@
 | `01` | **PSM-AI Essentials™** — Professional Scrum Master™ AI Essentials | Scrum.org |
 | `02` | **PSM II™** — Professional Scrum Master™ II | Scrum.org |
 | `03` | **PSM I™** — Professional Scrum Master™ I | Scrum.org |
-| `04` | **Oracle Database SQL Certified Associate** *(1Z0-071)* | Oracle |
-| `05` | **PCAP™** — Certified Associate in Python Programming | Python Institute |
-| `06` | **Agile Project Management** | HP LIFE |
-| `07` | **Introduction to Prompt Engineering with GitHub Copilot** | Microsoft / GitHub |
-| `08` | **Artificial Intelligence for Business** | — |
-| `09` | **Gemini for Google Workspace** | Google |
-| `10` | **Online Freelancing Strategies and AI** | — |
+| `04` | **PSPO I™** — Professional Scrum Product Owner™ I | Scrum.org |
+| `05` | **Oracle Database SQL Certified Associate** *(1Z0-071)* | Oracle |
+| `06` | **PCAP™** — Certified Associate in Python Programming | Python Institute |
+| `07` | **Agile Project Management** | HP LIFE |
+| `08` | **Introduction to Prompt Engineering with GitHub Copilot** | Microsoft / GitHub |
+| `09` | **Artificial Intelligence for Business** | — |
+| `10` | **Gemini for Google Workspace** | Google |
+| `11` | **Online Freelancing Strategies and AI** | — |
 
 <br>
 
