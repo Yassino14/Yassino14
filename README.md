@@ -147,17 +147,18 @@
 
 | # | Credential | Issuing Organization |
 | :-: | :--- | :--- |
-| `01` | **PSM-AI Essentials™** — Professional Scrum Master™ AI Essentials | Scrum.org |
-| `02` | **PSM II™** — Professional Scrum Master™ II | Scrum.org |
-| `03` | **PSM I™** — Professional Scrum Master™ I | Scrum.org |
-| `04` | **PSPO I™** — Professional Scrum Product Owner™ I | Scrum.org |
-| `05` | **Oracle Database SQL Certified Associate** *(1Z0-071)* | Oracle |
-| `06` | **PCAP™** — Certified Associate in Python Programming | Python Institute |
-| `07` | **Agile Project Management** | HP LIFE |
-| `08` | **Introduction to Prompt Engineering with GitHub Copilot** | Microsoft / GitHub |
-| `09` | **Artificial Intelligence for Business** | — |
-| `10` | **Gemini for Google Workspace** | Google |
-| `11` | **Online Freelancing Strategies and AI** | — |
+| `01` | **PSPO-AI Essentials™** — Professional Scrum Product Owner™ AI Essentials | Scrum.org |
+| `02` | **PSM-AI Essentials™** — Professional Scrum Master™ AI Essentials | Scrum.org |
+| `03` | **PSM II™** — Professional Scrum Master™ II | Scrum.org |
+| `04` | **PSM I™** — Professional Scrum Master™ I | Scrum.org |
+| `05` | **PSPO I™** — Professional Scrum Product Owner™ I | Scrum.org |
+| `06` | **Oracle Database SQL Certified Associate** *(1Z0-071)* | Oracle |
+| `07` | **PCAP™** — Certified Associate in Python Programming | Python Institute |
+| `08` | **Agile Project Management** | HP LIFE |
+| `09` | **Introduction to Prompt Engineering with GitHub Copilot** | Microsoft / GitHub |
+| `10` | **Artificial Intelligence for Business** | — |
+| `11` | **Gemini for Google Workspace** | Google |
+| `12` | **Online Freelancing Strategies and AI** | — |
 
 <br>
 
